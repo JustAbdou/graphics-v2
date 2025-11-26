@@ -1,0 +1,34 @@
+# Build directories
+_build_/
+bin/
+lib/
+
+# Object files
+*.o
+*.obj
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Generated makefiles (keep premake config)
+Makefile
+*.make
+
+# IDE files
+.vscode/
+.vs/
+*.suo
+*.user
+*.sln
+*.vcxproj
+*.vcxproj.filters
+
+# macOS
+.DS_Store
+
+# Temporary files
+*.swp
+*.swo
+*~
